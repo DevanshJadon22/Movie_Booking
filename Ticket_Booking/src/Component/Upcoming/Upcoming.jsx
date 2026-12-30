@@ -1,5 +1,5 @@
 
-import useMovie from '../../Hook/UseMovie'
+import useMovie from "../../Hook/useMovie";
 import Loading from '../Loading/Loading'
 import Card from '../Card/Card'
 

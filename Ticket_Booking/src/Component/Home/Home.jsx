@@ -26,7 +26,7 @@
 
 
 import React, { useState, useEffect } from 'react';
-import useMovie from '../../Hook/UseMovie';
+import useMovie from "../../Hook/useMovie";
 import Card from '../Card/Card';
 import Loading from '../Loading/Loading';
 
