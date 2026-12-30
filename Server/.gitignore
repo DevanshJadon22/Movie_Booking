@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Logs & OS Metadata
+logs/
+*.log
+npm-debug.log*
+.DS_Store
